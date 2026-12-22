@@ -1,6 +1,6 @@
 <div align="center">
 
-<p><img src="https://raw.githubusercontent.com/open-coder-ai/chock/main/docs/assets/readme/cover-chock-threat-intel.png" alt="chock-threat-intel wordmark and mark on a dusk-blue background." width="100%"></p>
+<p><img src="https://raw.githubusercontent.com/open-coder-ai/chock/main/docs/assets/readme/cover-chock-threat-intel.png" alt="chock-threat-intel: a weekly, human-reviewed ledger of agentic-AI threats, scored against the Chock catalog." width="100%"></p>
 
 </div>
 
@@ -45,7 +45,7 @@ Every weekly digest is in [`digests/`](digests/). Each is dated and immutable.
 
 ## Install
 
-chock is on PyPI, but the release there (0.15.2, 30 Sep 2026) is older than the engine this page describes. Install the frozen engine from its commit (Python 3.11 or newer):
+chock is on PyPI (`pip install chock`, Python 3.11 or newer). To install the exact engine commit this page describes instead:
 
 ```bash
 pip install "chock @ git+https://github.com/open-coder-ai/chock@992711af4cf8d4fd9c4c861f10ef6e53374d75d7"
