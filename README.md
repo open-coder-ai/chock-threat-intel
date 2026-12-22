@@ -1,6 +1,6 @@
 <div align="center">
 
-<p><img src="https://raw.githubusercontent.com/open-coder-ai/chock/main/docs/assets/readme/cover-chock-threat-intel.png" alt="chock-threat-intel wordmark and mark on a dusk-blue background." width="100%"></p>
+<p><img src="https://raw.githubusercontent.com/open-coder-ai/chock/main/docs/assets/readme/cover-chock-threat-intel.png" alt="chock-threat-intel: a weekly, human-reviewed ledger of agentic-AI threats, scored against the Chock catalog." width="100%"></p>
 
 </div>
 
