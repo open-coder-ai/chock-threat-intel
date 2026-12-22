@@ -45,10 +45,10 @@ Every weekly digest is in [`digests/`](digests/). Each is dated and immutable.
 
 ## Install
 
-chock is on PyPI, but the release there (0.15.2, 30 Sep 2026) is older than the engine this page describes. Install the frozen engine from its commit (Python 3.11 or newer):
+chock 1.4.0 is on PyPI (`pip install chock==1.4.0`), and its tag `v1.4.0` is the engine commit this page describes. To install that exact commit instead (Python 3.11 or newer):
 
 ```bash
-pip install "chock @ git+https://github.com/open-coder-ai/chock@992711af4cf8d4fd9c4c861f10ef6e53374d75d7"
+pip install "chock @ git+https://github.com/open-coder-ai/chock@22c9da556d6f287c6a68597b2f83e36ca3fe7cc4"
 ```
 
 ### Two ways to adopt it
